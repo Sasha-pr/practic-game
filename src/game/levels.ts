@@ -1,0 +1,73 @@
+import type { LevelDef } from './types'
+
+export const LEVELS: LevelDef[] = [
+  {
+    id: 1,
+    title: 'Двор у ёлки',
+    width: 1600,
+    spawn: { x: 60, y: 360 },
+    goal: { x: 1480, y: 360, w: 48, h: 80 },
+    matchGoal: 8,
+    matchMoves: 16,
+    themeHint: 'Найдите сундук и соберите украшения',
+    platforms: [
+      { x: 0, y: 460, w: 1600, h: 80, kind: 'ground' },
+      { x: 220, y: 380, w: 120, h: 22, kind: 'wood' },
+      { x: 420, y: 320, w: 130, h: 22, kind: 'wood' },
+      { x: 650, y: 360, w: 110, h: 22, kind: 'ice' },
+      { x: 860, y: 300, w: 140, h: 22, kind: 'wood' },
+      { x: 1100, y: 340, w: 160, h: 22, kind: 'ice' },
+      { x: 1320, y: 290, w: 120, h: 22, kind: 'wood' },
+    ],
+    checkpoints: [
+      { id: 'chest-1', x: 900, y: 248, w: 44, h: 52, label: 'Сундук' },
+    ],
+  },
+  {
+    id: 2,
+    title: 'Ледяная тропа',
+    width: 1800,
+    spawn: { x: 50, y: 360 },
+    goal: { x: 1680, y: 280, w: 48, h: 80 },
+    matchGoal: 10,
+    matchMoves: 14,
+    themeHint: 'Перепрыгните провалы и откройте подарок',
+    platforms: [
+      { x: 0, y: 460, w: 280, h: 80, kind: 'ground' },
+      { x: 360, y: 420, w: 140, h: 22, kind: 'ice' },
+      { x: 560, y: 360, w: 130, h: 22, kind: 'wood' },
+      { x: 760, y: 420, w: 120, h: 22, kind: 'ice' },
+      { x: 940, y: 340, w: 150, h: 22, kind: 'wood' },
+      { x: 1180, y: 300, w: 140, h: 22, kind: 'ice' },
+      { x: 1400, y: 360, w: 160, h: 22, kind: 'wood' },
+      { x: 1620, y: 360, w: 180, h: 120, kind: 'ground' },
+    ],
+    checkpoints: [
+      { id: 'gift-2', x: 980, y: 288, w: 44, h: 52, label: 'Подарок' },
+    ],
+  },
+  {
+    id: 3,
+    title: 'К новогодней ёлке',
+    width: 2000,
+    spawn: { x: 40, y: 340 },
+    goal: { x: 1880, y: 220, w: 56, h: 100 },
+    matchGoal: 12,
+    matchMoves: 15,
+    themeHint: 'Последний сундук перед ёлкой',
+    platforms: [
+      { x: 0, y: 460, w: 220, h: 80, kind: 'ground' },
+      { x: 280, y: 400, w: 110, h: 22, kind: 'wood' },
+      { x: 450, y: 340, w: 110, h: 22, kind: 'ice' },
+      { x: 640, y: 300, w: 120, h: 22, kind: 'wood' },
+      { x: 840, y: 360, w: 130, h: 22, kind: 'ice' },
+      { x: 1040, y: 300, w: 140, h: 22, kind: 'wood' },
+      { x: 1260, y: 260, w: 130, h: 22, kind: 'ice' },
+      { x: 1480, y: 320, w: 150, h: 22, kind: 'wood' },
+      { x: 1700, y: 280, w: 300, h: 180, kind: 'ground' },
+    ],
+    checkpoints: [
+      { id: 'chest-3', x: 1080, y: 248, w: 44, h: 52, label: 'Сундук' },
+    ],
+  },
+]

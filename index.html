@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#0b1a33" />
+    <title>Новогодний квест</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" width="960" height="540" aria-label="Игровое поле"></canvas>
+      <div id="hud" class="hud hidden" aria-live="polite">
+        <div class="hud-item"><span>Уровень</span><strong id="hud-level">1</strong></div>
+        <div class="hud-item"><span>Очки</span><strong id="hud-score">0</strong></div>
+        <div class="hud-item"><span>Цель</span><strong id="hud-goal">сундук</strong></div>
+      </div>
+      <div id="touch-controls" class="touch-controls hidden" aria-hidden="true">
+        <div class="touch-row">
+          <button type="button" data-dir="left" aria-label="Влево">◀</button>
+          <button type="button" data-dir="right" aria-label="Вправо">▶</button>
+        </div>
+        <button type="button" class="jump" data-dir="jump" aria-label="Прыжок">Прыжок</button>
+      </div>
+      <div id="overlay" class="overlay">
+        <div class="panel" id="panel">
+          <p class="eyebrow">зимняя сказка</p>
+          <h1 id="panel-title">Новогодний квест</h1>
+          <p id="panel-text">Пробегите короткие уровни и откройте сундуки в мини-игре «три в ряд».</p>
+          <div class="actions">
+            <button type="button" id="btn-primary">Начать</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
